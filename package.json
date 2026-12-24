@@ -1,6 +1,6 @@
 {
   "name": "dsh-agent-mode-switch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Switch a DeepSeek Harness session's agent mode (preset) from the composer or with /mode, even after the conversation has started.",
   "license": "MIT",
   "author": "YaoqiangMa",

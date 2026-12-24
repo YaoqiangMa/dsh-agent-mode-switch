@@ -1,0 +1,3 @@
+- insert:
+    - id: agent-mode-switch
+      name: dsh-agent-mode-switch

@@ -1,0 +1,50 @@
+{
+  "name": "dsh-agent-mode-switch",
+  "version": "1.0.0",
+  "description": "Switch a DeepSeek Harness session's agent mode (preset) from the composer or with /mode, even after the conversation has started.",
+  "license": "MIT",
+  "author": "YaoqiangMa",
+  "homepage": "https://github.com/YaoqiangMa/dsh-agent-mode-switch#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YaoqiangMa/dsh-agent-mode-switch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YaoqiangMa/dsh-agent-mode-switch/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "mode-switch"
+  ],
+  "type": "module",
+  "main": "./host.js",
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
